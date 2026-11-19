@@ -4,7 +4,7 @@ HD replacement textures for *Dirge of Cerberus: Final Fantasy VII* (PS2, USA, SL
 
 You can use this pack in two ways:
 
-- **The native PC port** (link to come). Its launcher downloads and installs this pack for you, so you do not need to download anything from this page yourself.
+- **[The native PC port](https://github.com/AbsoluteXYZero/dirge-of-cerberus-pc-port).** Its launcher downloads and installs this pack for you, so you do not need to download anything from this page yourself.
 - **The PCSX2 emulator.** See [Use it in PCSX2](#use-it-in-pcsx2) below.
 
 ## Where it came from
