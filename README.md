@@ -2,7 +2,10 @@
 
 HD replacement textures for *Dirge of Cerberus: Final Fantasy VII* (PS2, USA, SLUS-21419).
 
-The Dirge of Cerberus PC port's launcher downloads and installs this pack for you. You do not need to download anything from this page yourself.
+You can use this pack in two ways:
+
+- **The native PC port** (link to come). Its launcher downloads and installs this pack for you, so you do not need to download anything from this page yourself.
+- **The PCSX2 emulator.** See [Use it in PCSX2](#use-it-in-pcsx2) below.
 
 ## Where it came from
 
@@ -18,10 +21,14 @@ The pack is in this repository's [releases](../../releases), as independent zip 
 
 `manifest.json` in each release lists every part with its size and SHA-256. The launcher uses it to check each download.
 
-To install the pack by hand:
+To install the pack in the native port by hand:
 
 1. Download all `doc-hd-textures-*-part*.zip` files from the newest release.
 2. Extract all of them into the same folder.
 3. In the launcher, on the Play page, choose that folder as the texture pack folder.
 
-The pack also works in PCSX2: put the `SLUS-21419` folder in PCSX2's `textures` folder.
+## Use it in PCSX2
+
+1. Download all `doc-hd-textures-*-part*.zip` files from the newest release.
+2. Extract all of them into PCSX2's `textures` folder. The result must be `textures/SLUS-21419/replacements/...`.
+3. In PCSX2, open Settings > Graphics > Texture Replacement, and turn on "Load Textures".
